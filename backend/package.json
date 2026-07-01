@@ -14,8 +14,8 @@
     "mongodb",
     "scheduler"
   ],
-  "author": "Yash Agarwal",
-  "license": "MIT",
+  "author": "",
+  "license": "ISC",
   "description": "A full-stack CPU Scheduling Simulator implementing classical scheduling algorithms with visualization and performance analysis.",
   "dependencies": {
     "cors": "^2.8.5",
