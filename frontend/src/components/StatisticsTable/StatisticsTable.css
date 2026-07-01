@@ -1,0 +1,50 @@
+.stats-container{
+
+    margin-top:40px;
+
+}
+
+.stats-container h2{
+
+    margin-bottom:15px;
+
+}
+
+.stats-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:#161b22;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+}
+
+.stats-table th{
+
+    background:#21262d;
+
+    color:#58a6ff;
+
+}
+
+.stats-table th,
+.stats-table td{
+
+    padding:14px;
+
+    text-align:center;
+
+    border:1px solid #30363d;
+
+}
+
+.stats-table tbody tr:hover{
+
+    background:#1c2128;
+
+}

@@ -1,0 +1,66 @@
+.process-table{
+
+    width:100%;
+
+    background:#161b22;
+
+    margin-top:25px;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+}
+
+.process-table th{
+
+    background:#21262d;
+
+    color:#58a6ff;
+
+}
+
+.process-table th,
+.process-table td{
+
+    border:1px solid #30363d;
+
+    padding:14px;
+
+    text-align:center;
+
+}
+
+.process-table input{
+
+    width:80px;
+
+    padding:8px;
+
+    border-radius:6px;
+
+    background:#0d1117;
+
+    color:white;
+
+    border:1px solid #30363d;
+
+}
+
+.delete-btn{
+
+    background:#da3633;
+
+    color:white;
+
+    padding:8px 16px;
+
+    border-radius:6px;
+
+}
+
+.delete-btn:hover{
+
+    background:#f85149;
+
+}

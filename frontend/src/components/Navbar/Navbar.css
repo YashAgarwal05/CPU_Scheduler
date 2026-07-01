@@ -1,0 +1,48 @@
+.navbar{
+    width:100%;
+    height:70px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 40px;
+
+    background:#161b22;
+
+    border-bottom:1px solid #30363d;
+
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight:700;
+    color:#58a6ff;
+}
+
+.tag{
+    color:#8b949e;
+    font-size:0.95rem;
+}
+
+@media(max-width:700px){
+
+.navbar{
+
+    flex-direction:column;
+    justify-content:center;
+    gap:6px;
+    height:90px;
+
+}
+
+.logo{
+
+    font-size:1.2rem;
+
+}
+
+}

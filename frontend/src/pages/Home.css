@@ -1,0 +1,100 @@
+.home{
+    width:90%;
+    margin:auto;
+    padding:40px 0;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.controls{
+    display:flex;
+    gap:15px;
+    margin-bottom:25px;
+    flex-wrap:wrap;
+}
+
+.controls input,
+.controls select{
+
+    background:#161b22;
+    color:white;
+    border:1px solid #333;
+    padding:10px;
+    border-radius:8px;
+
+}
+
+table{
+
+    width:100%;
+    background:#161b22;
+
+}
+
+th,td{
+
+    border:1px solid #333;
+    padding:12px;
+    text-align:center;
+
+}
+
+td input{
+
+    width:80px;
+
+    background:#0d1117;
+    color:white;
+
+    border:1px solid #333;
+
+    padding:8px;
+
+}
+
+.buttons{
+
+    margin-top:20px;
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+button{
+
+    background:#238636;
+
+    color:white;
+
+    padding:12px 22px;
+
+    border-radius:8px;
+
+}
+
+.delete{
+
+    background:#da3633;
+
+}
+
+.output{
+
+    margin-top:30px;
+
+    background:#161b22;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    overflow:auto;
+
+    max-height:450px;
+
+}
